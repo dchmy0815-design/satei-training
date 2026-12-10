@@ -1,6 +1,6 @@
 // 公開のたびに tools/build.mjs が下の CACHE 名に版番号(日時)を入れる。
 // sw.js の中身が変わるとスマホ側で新しい版に切り替わり、古いキャッシュは消える。
-const CACHE = "satei-training-20261209-1922";
+const CACHE = "satei-training-20261210-1717";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
